@@ -20,6 +20,9 @@ Using long arithemetic(parentheses, exponents, etc.)
 ...
 
 
+## Screenshot
+Screenshot 2026-12-11 214826.png
+
 
 ## Author
 Created by Wyatt Iler as part of my Computer Science 1 course work.
