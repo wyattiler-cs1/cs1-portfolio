@@ -21,7 +21,7 @@ Using long arithemetic(parentheses, exponents, etc.)
 
 
 ## Screenshot
-Screenshot 2026-12-11 214826.png
+Screenshot of Pi Approximation.png
 
 
 ## Author
