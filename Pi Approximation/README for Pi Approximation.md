@@ -7,17 +7,11 @@ This program asks the user for an error tolerance. Then the user prints pi appro
 ## Skill Practiced
 Using while loops
 Using floats 
-Using long arithemetic(parentheses, exponents, etc.)
+Using long arithmetic (parentheses, exponents, etc.)
 
 
 ## What I learned
-...
-
-
-
-
-## Future Improvements
-...
+I learned how to use format specifiers to round numbers to specified decimal places.
 
 
 ## Screenshot
@@ -25,4 +19,4 @@ Using long arithemetic(parentheses, exponents, etc.)
 
 
 ## Author
-Created by Wyatt Iler as part of my Computer Science 1 course work.
+Created by Wyatt Iler as part of my Computer Science 1 coursework.
