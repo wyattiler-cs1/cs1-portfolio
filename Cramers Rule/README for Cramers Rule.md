@@ -1,16 +1,18 @@
 # Cramer's Rule
 
 
+## Description
+This program uses Cramer's Rule to solve a linear system.
+
+
 ## Skills Practiced:
-...
+- Creating Two-Dimensional Lists
+- Creating Functions
+- Using arithmetic in programs
 
 
 ## What I Learned:
-...
-
-
-## Future Improvements
-...
+I learned how to create two-dimensional lists.
 
 
 ## Screenshot
