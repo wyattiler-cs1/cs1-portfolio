@@ -1,6 +1,11 @@
 # Username and Password
 
 
+## Description
+This program will read a text containing usernames and passwords. 
+It will then prompt the user to enter their username and password.
+
+
 ## Skills Practiced:
 - Reading text files
 - Using if statements
