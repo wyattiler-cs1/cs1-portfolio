@@ -21,7 +21,7 @@ Using long arithemetic(parentheses, exponents, etc.)
 
 
 ## Screenshot
-![image alt]([Screenshot of Pi Approximation.png](https://github.com/wyattiler-cs1/cs1-portfolio/blob/c5f516b48a7ed22a56165550a74513923daca37b/Project%202%20-%20Pi%20Approximation/Screenshot%202026-12-11%20214826.png))
+![](Screenshot%202026-12-11%20214826.png)
 
 
 ## Author
