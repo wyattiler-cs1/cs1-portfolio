@@ -1,21 +1,21 @@
-#User Information
+# User Information
 
 
-##Skills Practiced:
+## Skills Practiced:
 ...
 
 
-##What I Learned:
+## What I Learned:
 ...
 
 
-##Future Improvements
+## Future Improvements
 ...
 
 
-##Screenshot
+## Screenshot
 
 
 
-##Author
+## Author
 Created by Wyatt Iler as part of my Computer Science I course-work.
